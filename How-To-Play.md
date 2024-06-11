@@ -1,5 +1,3 @@
-Welcome to the Survivor wiki!
-
 How to play:
 Ensure you've seeded the Database. 
 
